@@ -1,4 +1,4 @@
-# k3s
+# Turn off swap, install k3s
 
 As root:
 
@@ -60,9 +60,9 @@ curl --header "Host: whoami.marcinkopanski.com" 10.0.0.10
 # If not working after creating tunnel
 
 Try forcing your machine to forget the old "NXDOMAIN" result:
-Linux (Systemd): sudo resolvectl flush-caches
-macOS: sudo killall -HUP mDNSResponder
-Windows: ipconfig /flushdns
+- Linux (Systemd): sudo resolvectl flush-caches
+- macOS: sudo killall -HUP mDNSResponder
+- Windows: ipconfig /flushdns
 
 # Force HTTPS (Security)
 
